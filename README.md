@@ -4,17 +4,17 @@ A modern, responsive job board built with Next.js and TypeScript. Job seekers ca
 
 ## Screenshots
 
-### Find Jobs
+### Application Submitted
 ![Job board application](./application-submitted.png)
 
 ### Profile Setup
-![Profile setup and skills form](./profile-setup.png)
+![Profile setup and skills form](./user-profile.png)
 
 ### Sign Up
-![Sign-up page](./sign-up.png)
+![Sign-up page](./signup-screen.png)
 
-### Candidate Profile
-![Candidate profile dashboard](./candidate-profile.png)
+### Account Creation
+![Create account](./multi-step-form.png)
 
 ## Demo
 
