@@ -5,20 +5,20 @@ A modern, responsive job board built with Next.js and TypeScript. Job seekers ca
 ## Screenshots
 
 ### Find Jobs
-![Job board application](./docs/screenshots/application-submitted.png)
+![Job board application](./application-submitted.png)
 
 ### Profile Setup
-![Profile setup and skills form](./docs/screenshots/profile-setup.png)
+![Profile setup and skills form](./profile-setup.png)
 
 ### Sign Up
-![Sign-up page](./docs/screenshots/sign-up.png)
+![Sign-up page](./sign-up.png)
 
 ### Candidate Profile
-![Candidate profile dashboard](./docs/screenshots/candidate-profile.png)
+![Candidate profile dashboard](./candidate-profile.png)
 
 ## Demo
 
-[Watch the demo video](./docs/videos/demo.mp4)
+[Watch the demo video](https://lnkd.in/p/dqSi8fzw)
 
 ## Features
 
